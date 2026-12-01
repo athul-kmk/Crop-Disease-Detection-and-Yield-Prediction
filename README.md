@@ -313,6 +313,37 @@ The application will open in your browser.
 - Develop a mobile-friendly application.
 - Improve model performance through additional validation and experimentation.
 
+## Download Trained Models
+
+The trained model files are hosted separately on Hugging Face to keep this GitHub repository lightweight.
+
+**Model repository:**  
+https://huggingface.co/athul0106/crop-disease-yield-models
+
+### Download Instructions
+
+After cloning this repository, follow these steps:
+
+1. Install the project dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+2. Download the trained models:
+
+```bash
+python download_models.py
+```
+
+The downloader automatically retrieves any missing model files and saves them in the `models/` directory.
+
+### Run the Application
+
+```bash
+streamlit run app/app.py
+```
+
 ## 👨‍💻 Author
 
 **Athul Krishna**

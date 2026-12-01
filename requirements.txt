@@ -12,3 +12,4 @@ opencv-python
 joblib
 pyarrow
 requests
+huggingface_hub
