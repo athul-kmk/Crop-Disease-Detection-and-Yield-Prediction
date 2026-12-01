@@ -1,0 +1,12 @@
+[
+    "district",
+    "season",
+    "year_yield",
+    "forecast_lead_months",
+    "previous_year_yield",
+    "season_cumulative_rainfall",
+    "season_average_temperature",
+    "season_average_max_temperature",
+    "season_average_min_temperature",
+    "season_average_humidity"
+]

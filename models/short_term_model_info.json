@@ -1,0 +1,19 @@
+{
+    "model": "Random Forest Regressor",
+    "crop": "Rice",
+    "region": "Kerala",
+    "training_period": "1999-2014",
+    "testing_period": "2015-2018",
+    "reserved_evaluation_year": 2019,
+    "forecast_leads": [
+        1,
+        2,
+        3
+    ],
+    "training_samples": 1920,
+    "testing_samples": 345,
+    "reserved_samples": 44,
+    "reserved_2019_mae": 0.2962,
+    "reserved_2019_rmse": 0.3547,
+    "reserved_2019_r2": 0.5906
+}

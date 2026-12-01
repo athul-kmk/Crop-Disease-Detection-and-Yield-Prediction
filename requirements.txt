@@ -1,0 +1,14 @@
+
+streamlit
+tensorflow==2.21.0
+keras==3.12.4
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+Pillow
+opencv-python
+joblib
+pyarrow
+requests
